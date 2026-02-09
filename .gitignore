@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Project specific
+results/
+results_log.txt
+metrics_output.txt
+
+# System
+.DS_Store
